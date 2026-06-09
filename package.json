@@ -1,0 +1,13 @@
+{
+  "name": "void-haus-backend",
+  "version": "1.0.0",
+  "description": "Companion backend node for Void Haus Command Console",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  }
+}
